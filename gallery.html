@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery My Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #222;
+      padding: 15px 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #ccc;
+      font-size: 16px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+    nav ul li a:hover {
+      color: #fff;
+      box-shadow: 0 0 10px currentColor, 0 0 20px currentColor;
+    }
+    nav ul li a.active {
+      background: #b966ff;
+      color: #000;
+      font-size: 18px;
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #00f0ff, 0 0 40px #00f0ff;
+    }
+    
+    .gallery-hero {
+      background: linear-gradient(135deg, #b966ffaa, #220033aa);
+      text-align: center;
+      padding: 100px 20px 80px;
+    }
+    .gallery-hero h1 {
+      font-size: 52px;
+      color: #b966ff;
+      text-shadow: 0 0 15px #b966ff;
+      margin-bottom: 15px;
+    }
+    .gallery-hero p {
+      font-size: 20px;
+      color: #ddd;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    
+    .gallery {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 20px;
+    }
+    .gallery h2 {
+      text-align: center;
+      color: #b966ff;
+      margin-bottom: 30px;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #b966ff;
+    }
+
+    
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 2000;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.9);
+      justify-content: center;
+      align-items: center;
+    }
+    .lightbox img {
+      max-width: 90%;
+      max-height: 80%;
+      border-radius: 12px;
+      box-shadow: 0 0 30px #b966ff;
+    }
+    .lightbox:target {
+      display: flex;
+    }
+
+    
+    footer {
+      background: #222;
+      text-align: center;
+      padding: 20px;
+      margin-top: 80px;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.4);
+    }
+    footer p {
+      margin: 0;
+      color: #aaa;
+    }
+  
+      </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="business.html">Business</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+      </ul>
+    </nav>
+  </header>
+   
+  <section class="gallery-hero">
+    <h1>My Gallery</h1>
+    <p>A collection of my Photos, with classmates, family, and Love once.</p>
+  </section>
+
+  
+  <section class="gallery">
+    <h2>Photos</h2>
+    <div class="gallery-grid">
+      <a href="#img1"><img src="img/2.jpg" alt="Gallery 1"></a>
+      <a href="#img2"><img src="img/9.jpg" alt="Gallery 2"></a>
+      <a href="#img3"><img src="img/10.jpg" alt="Gallery 3"></a>
+      <a href="#img4"><img src="img/9.jpg" alt="Gallery 4"></a>
+      <a href="#img5"><img src="img/3.jpg" alt="Gallery 5"></a>
+      <a href="#img6"><img src="img/4.jpg" alt="Gallery 6"></a>
+      <a href="#img6"><img src="img/6.jpg" alt="Gallery 7"></a>
+      <a href="#img6"><img src="img/7.jpg" alt="Gallery 8"></a>
+      <a href="#img6"><img src="img/7 (1).jpg" alt="Gallery 6"></a>
+      <a href="#img6"><img src="img/8.jpg" alt="Gallery 7"></a>
+      <a href="#img6"><img src="img/14.jpg" alt="Gallery 8"></a>
+      <a href="#img6"><img src="img/11.jpg" alt="Gallery 8"></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Frederick. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

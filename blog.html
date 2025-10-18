@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - My Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      background: #222;
+      padding: 15px 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #ccc;
+      font-size: 16px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+    nav ul li a:hover {
+      color: #fff;
+      box-shadow: 0 0 10px currentColor, 0 0 20px currentColor;
+    }
+    nav ul li a.active {
+      background: #ff4da6;
+      color: #000;
+      font-size: 18px;
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #00f0ff, 0 0 40px #00f0ff;
+    }
+   
+    .blog-hero {
+      background: linear-gradient(135deg, #ff4da6aa, #330022aa);
+      text-align: center;
+      padding: 100px 20px 80px;
+    }
+    .blog-hero h1 {
+      font-size: 52px;
+      color: #ff4da6;
+      text-shadow: 0 0 15px #ff4da6;
+      margin-bottom: 15px;
+    }
+    .blog-hero p {
+      font-size: 20px;
+      color: #ddd;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    
+    .blog {
+      max-width: 1100px;
+      margin: 80px auto;
+      padding: 20px;
+    }
+    .blog h2 {
+      text-align: center;
+      color: #ff4da6;
+      margin-bottom: 40px;
+    }
+    .posts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+    .post {
+      background: #2a2a2a;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0,0,0,0.6);
+      transition: 0.3s;
+    }
+    .post:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 20px #ff4da6;
+    }
+    .post img {
+      width: 100%;
+      display: block;
+    }
+    .post-content {
+      padding: 20px;
+    }
+    .post-content h3 {
+      color: #ff4da6;
+      margin-bottom: 10px;
+    }
+    .post-content p {
+      color: #ccc;
+      margin-bottom: 15px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #ff4da6;
+      color: #000;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+      box-shadow: 0 0 10px #ff4da6, 0 0 20px #ff4da6;
+    }
+    .btn:hover {
+      background: #e60073;
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #ff4da6, 0 0 40px #ff4da6;
+    }
+  
+    footer {
+      background: #222;
+      text-align: center;
+      padding: 20px;
+      margin-top: 80px;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.4);
+    }
+    footer p {
+      margin: 0;
+      color: #aaa;
+    }
+      </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="business.html">Business</a></li>
+        <li><a href="blog.html" class="active" >Blog</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="blog-hero">
+    <h1>My Blog</h1>
+    <p>Thoughts, ideas, and simple updates about my journey, projects.</p>
+  </section>
+
+  
+  <section class="blog">
+    <h2>Latest Posts</h2>
+    <div class="posts">
+      <div class="post">
+        <img src="img/web.jpg" alt="Post Image">
+        <div class="post-content">
+          <h3>🚀 Starting My Website Journey</h3>
+          <p>I’m excited to share the beginning of my personal website project and what I’ve learned so far.</p>
+          
+        </div>
+      </div>
+      <div class="post">
+        <img src="img/OIP.jpg" alt="Post Image">
+        <div class="post-content">
+          <h3>💡 My Productivity Tip</h3>
+          <p>Here are some of the ways I stay productive and motivated while working on projects.</p>
+          
+        </div>
+      </div>
+      <div class="post">
+        <img src="img/full.jpg" alt="Post Image">
+        <div class="post-content">
+          <h3>🎯 Future Goals & Projects</h3>
+          <p>A sneak peek at some ideas and projects I’m planning to work on in the near future.</p>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer>
+    <p>&copy; 2025 Frederick. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
